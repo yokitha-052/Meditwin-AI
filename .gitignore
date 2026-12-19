@@ -1,0 +1,44 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Database files
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Machine Learning model files
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# Uploaded private data
+private_data/
+patient_records/
+medical_reports/
